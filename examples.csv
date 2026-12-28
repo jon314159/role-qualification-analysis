@@ -1,10 +1,10 @@
-candidate,role,before_reply,after_reply,evidence
-Luz,Employer Accounts,question,match,Two years improving records checks combined with 60 college credits.
-Luz,Revenue and Enterprise Services,match,match,Her original records review experience and credits already supported this role.
-Luz,Fiscal Policy and Planning,question,gap,Her reviews covered document quality only.
-Priya,Employer Accounts,match,match,Her degree and database work already supported this role.
-Priya,Revenue and Enterprise Services,question,match,Licensing staff used her address history to verify and correct records.
-Priya,Fiscal Policy and Planning,question,gap,She reconciled row counts and rejected keys without reviewing financial statements.
-Evan,Employer Accounts,question,gap,He compared bills and checked hearing notices without reviewing operating procedures.
-Evan,Revenue and Enterprise Services,minimum unmet,minimum unmet,He had no qualifying credits or degree and his bill tracking did not cover records management.
-Evan,Fiscal Policy and Planning,question,gap,His legislative research duties did not include financial reporting.
+candidate,role,before_reply,after_reply,minimum_before,minimum_after,evidence
+Luz,Employer Accounts,question,match,unknown,met,Two years improving records checks plus 60 college credits met the combined route.
+Luz,Revenue and Enterprise Services,match,match,met,met,Her original records review experience and credits already supported this role.
+Luz,Fiscal Policy and Planning,question,gap,unknown,unknown,Her document quality checks did not establish the fiscal analysis needed for the combined route.
+Priya,Employer Accounts,match,match,met,met,Her degree and database work already supported this role.
+Priya,Revenue and Enterprise Services,question,match,met,met,Her degree met the minimum. Licensing staff used her address history to verify and correct records.
+Priya,Fiscal Policy and Planning,question,gap,met,met,Her degree met the minimum. Checking row counts and rejected keys gave no example of financial reporting.
+Evan,Employer Accounts,question,gap,unknown,unknown,He compared bills and checked hearing notices. His reply gave no qualifying period of process review.
+Evan,Revenue and Enterprise Services,minimum unmet,minimum unmet,unmet,unmet,He had no qualifying credits or degree and his bill tracking did not cover records management or transaction audits.
+Evan,Fiscal Policy and Planning,question,gap,unknown,unknown,His legislative research duties did not include financial reporting.
