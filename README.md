@@ -40,7 +40,7 @@ SQLite checks candidate and role keys and rejects duplicate pairs. A `CROSS JOIN
 
 ## Two separate studies
 
-I built the larger Python and SQLite tool with AI assistance. In December 2026, I ran two offline comparisons using the same 20 fictional profiles. Each shortlist entry represents one candidate paired with one job.
+In December 2026, I ran two offline comparisons in a separate Python and SQLite tool using the same 20 fictional profiles. Each shortlist entry represents one candidate paired with one job.
 
 **[Follow-up questions](https://jonathancapalbo.me/qualification-analysis.html#study).** I checked the profiles against 165 postings and held the rules fixed. After 81 simulated replies, shortlist entries rose from 23 to 35. Seven candidates gained entries. I knew the questions and requirements when I prepared the replies.
 
